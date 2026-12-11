@@ -48,6 +48,8 @@ Place the four provided CSV files in `data/`, named `train_test.csv`, `validatio
 python -m pip install -r requirements.txt
 python predict.py
 python score.py --predictions validation_predictions.csv --december-predictions data/december_chart_inputs.csv
+python unseen.py     # unseen city test
+python analysis.py   # error analysis and charts
 ```
 
 ## 📁 Project structure
